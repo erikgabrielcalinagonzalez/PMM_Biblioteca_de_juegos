@@ -13,6 +13,7 @@ import es.iestiernogalvan.bibliotecadejuegos.misjuegos.BibliotecaJuegos
 class MainActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityMainBinding
+    private lateinit var adaptador: JuegoAdapter
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

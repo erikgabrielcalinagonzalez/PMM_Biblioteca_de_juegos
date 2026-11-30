@@ -4,6 +4,7 @@ import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
 import es.iestiernogalvan.bibliotecadejuegos.databinding.ItemJuegoBinding
+import es.iestiernogalvan.bibliotecadejuegos.misjuegos.BibliotecaJuegos.juegos
 import es.iestiernogalvan.bibliotecadejuegos.misjuegos.Juego
 
 class JuegoAdapter (
@@ -19,10 +20,10 @@ class JuegoAdapter (
         return JuegoViewHolder(binding)
     }
     override fun onBindViewHolder(holder: JuegoViewHolder, position: Int) {
-        val libro = libros[position]
-        holder.binding.textoTitulo.text = libro.titulo
-        holder.binding.textoDesarrolladora.text = libro.desarrolladora
-        holder.binding.root.setOnClickListener { alPulsar(libro) }
+        val juego = juegos[position]
+        holder.binding.textoTitulo.text = juego.titulo
+        holder.binding.textoDesarrolladora.text = juego.desarrolladora
+        holder.binding.root.setOnClickListener { alPulsar(juego) }
     }
 
     override fun getItemCount() = libros.size
