@@ -8,9 +8,9 @@ object BibliotecaJuegos {
     )
     private var ultimoId = juegos.size
 
-    fun anadir(titulo: String, autor: String, genero: String, formato: String, leido: Boolean) {
+    fun anadir(titulo: String, desarolladora: String, genero: String, formato: String, leido: Boolean) {
         ultimoId++
-        juegos.add(Juego(ultimoId, titulo, autor, genero, formato, leido))
+        juegos.add(Juego(ultimoId, titulo, desarolladora, genero, formato, leido))
     }
     fun buscar(id: Int): Juego? = juegos.find { it.id == id }
     fun borrar(id: Int) {

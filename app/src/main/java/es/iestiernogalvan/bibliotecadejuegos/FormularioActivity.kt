@@ -2,11 +2,13 @@ package es.iestiernogalvan.bibliotecadejuegos
 
 import android.os.Bundle
 import android.view.LayoutInflater
+import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import es.iestiernogalvan.bibliotecadejuegos.databinding.ActivityFormularioBinding
+import es.iestiernogalvan.bibliotecadejuegos.misjuegos.BibliotecaJuegos
 
 class FormularioActivity : AppCompatActivity() {
     private lateinit var binding: ActivityFormularioBinding
@@ -30,7 +32,7 @@ class FormularioActivity : AppCompatActivity() {
 
     private fun guardar() {
         val titulo = binding.editTitulo.text.toString().trim()
-        val autor = binding.editAutor.text.toString().trim()
+        val desarolladora = binding.editDesarolladora.text.toString().trim()
 
         if (titulo.isEmpty()) {
             binding.editTitulo.error = getString(R.string.error_obligatorio)
@@ -38,22 +40,23 @@ class FormularioActivity : AppCompatActivity() {
             return
         }
 
-        if (autor.isEmpty()) {
-            binding.editAutor.error = getString(R.string.error_obligatorio)
-            binding.editAutor.requestFocus()
+        if (desarolladora.isEmpty()) {
+            binding.editDesarolladora.error = getString(R.string.error_obligatorio)
+            binding.editDesarolladora.requestFocus()
             return
         }
 
         val genero = binding.spinnerGenero.selectedItem.toString()
         val formato = when (binding.grupoFormato.checkedRadioButtonId) {
-            R.id.radio_electronico -> getString(R.string.electronico)
-            R.id.radio_audiolibro -> getString(R.string.audiolibro)
-            else -> getString(R.string.papel)
+            R.id.radio_fisico -> getString(R.string.formato_op1)
+            R.id.radio_digital -> getString(R.string.formato_op2)
+            R.id.radio_realidad_virtual -> getString(R.string.formato_op3)
+            else -> getString(R.string.formato_op2)
         }
-        val leido = binding.checkLeido.isChecked
+        val jugado = binding.checkJugado.isChecked
 
-    Biblioteca.anadir(titulo, autor, genero, formato, leido)
-    Toast.makeText(this, R.string.libro_guardado, Toast.LENGTH_SHORT).show()
+    BibliotecaJuegos.anadir(titulo, desarolladora, genero, formato, jugado)
+    Toast.makeText(this, R.string.juego_guardado, Toast.LENGTH_SHORT).show()
     finish()
     }
 

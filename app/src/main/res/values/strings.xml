@@ -25,6 +25,8 @@
     <string name="boton_guardar">Guardar</string>
     <string name="anadir_juego">Añadir juego</string>
     <string name="boton_borrar">Borrar</string>
+    <string name="error_obligatorio">Apartado obligatorio</string>
+    <string name="juego_guardado">El juego se guardó.</string>
 
 
 </resources>

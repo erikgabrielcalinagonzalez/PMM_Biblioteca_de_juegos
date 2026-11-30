@@ -23,7 +23,9 @@
     <string name="boton_cancelar">Cancel</string>
     <string name="boton_guardar">Register</string>
     <string name="anadir_juego">Add game</string>
-    <string name="boton_borrar">Delete</string>>
+    <string name="boton_borrar">Delete</string>
+    <string name="error_obligatorio">Obligatory space</string>
+    <string name="juego_guardado">The game is registered</string>>
 
 
 

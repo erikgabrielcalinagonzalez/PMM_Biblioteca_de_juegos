@@ -1,14 +1,18 @@
 package es.iestiernogalvan.bibliotecadejuegos
 
+import android.content.Intent
 import android.os.Bundle
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import androidx.recyclerview.widget.LinearLayoutManager
+import es.iestiernogalvan.bibliotecadejuegos.databinding.ActivityMainBinding
+import es.iestiernogalvan.bibliotecadejuegos.misjuegos.BibliotecaJuegos
 
 class MainActivity : AppCompatActivity() {
 
-
+    private lateinit var binding: ActivityMainBinding
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -19,5 +23,15 @@ class MainActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
+
+        binding.botonAnadir.setOnClickListener {
+            startActivity(Intent(this, FormularioActivity::class.java))
+        }
+
+        adaptador = JuegoAdapter(BibliotecaJuegos.juegos) { juego -> abrirDetalle(juego) }
+        binding.listaJuegos.layoutManager = LinearLayoutManager(this)
+        binding.listaJuegos.adapter = adaptador
     }
+
+
 }
