@@ -9,12 +9,9 @@ import es.iestiernogalvan.bibliotecadejuegos.misjuegos.Juego
 
 class JuegoAdapter (
     private val libros: List<Juego>,
-    private val alPulsar: (Juego) -> Unit
-) : RecyclerView.Adapter<JuegoAdapter.JuegoViewHolder>() {
-        // Guarda las vistas de una tarjeta para no buscarlas cada vez que se reutiliza
+    private val alPulsar: (Juego) -> Unit) : RecyclerView.Adapter<JuegoAdapter.JuegoViewHolder>() {
         class JuegoViewHolder(val binding: ItemJuegoBinding) : RecyclerView.ViewHolder(binding.root)
 
-    // Crea una tarjeta nueva a partir de item_libro.xml
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): JuegoViewHolder {
         val binding = ItemJuegoBinding.inflate(LayoutInflater.from(parent.context), parent, false)
         return JuegoViewHolder(binding)

@@ -2,6 +2,7 @@ package es.iestiernogalvan.bibliotecadejuegos
 
 import android.content.Intent
 import android.os.Bundle
+import android.view.View
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -32,6 +33,17 @@ class MainActivity : AppCompatActivity() {
         adaptador = JuegoAdapter(BibliotecaJuegos.juegos) { juego -> abrirDetalle(juego) }
         binding.listaJuegos.layoutManager = LinearLayoutManager(this)
         binding.listaJuegos.adapter = adaptador
+
+
+    }
+
+    override fun onResume() {
+        super.onResume()
+        actualizarLista()
+    }
+    private fun actualizarLista() {
+        adaptador.notifyDataSetChanged()
+        binding.textoVacio.visibility = if (BibliotecaJuegos.juegos.isEmpty()) View.VISIBLE else View.GONE
     }
 
 

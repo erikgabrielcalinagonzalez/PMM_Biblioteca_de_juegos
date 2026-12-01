@@ -13,9 +13,11 @@ object BibliotecaJuegos {
         juegos.add(Juego(ultimoId, titulo, desarolladora, genero, formato, leido))
     }
     fun buscar(id: Int): Juego? = juegos.find { it.id == id }
+
     fun borrar(id: Int) {
         juegos.removeAll { it.id == id }
     }
+
     fun borrarTodos() {
         juegos.clear()
     }
