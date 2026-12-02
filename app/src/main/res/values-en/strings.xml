@@ -13,11 +13,13 @@
         <item>Others</item>
     </string-array>
 
-    <string name="detalle_genero">Genre: %1$s</string>
-    <string name="formato_juego">Game format</string>
-    <string name="formato_op1">Physical</string>
-    <string name="formato_op2">Digital</string>
-    <string name="formato_op3">Virtual Reality</string>
+    <string-array name="formato">
+        <item>Physical</item>
+        <item>Digital</item>
+        <item>Virtual reality</item>
+    </string-array>
+
+
     <string name="titulo_generos">Genre</string>
     <string name="form_chek_jugado">Played</string>
     <string name="boton_cancelar">Cancel</string>

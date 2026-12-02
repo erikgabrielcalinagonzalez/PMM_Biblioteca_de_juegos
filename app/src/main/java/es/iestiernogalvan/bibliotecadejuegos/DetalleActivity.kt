@@ -1,14 +1,22 @@
 package es.iestiernogalvan.bibliotecadejuegos
 
 import android.nfc.NfcAdapter.EXTRA_ID
-import android.provider.Settings.Global.getString
+import android.os.Bundle
+import androidx.activity.enableEdgeToEdge
+import androidx.appcompat.app.AppCompatActivity
 import es.iestiernogalvan.bibliotecadejuegos.databinding.ActivityDetalleBinding
+import es.iestiernogalvan.bibliotecadejuegos.databinding.ActivityFormularioBinding
 import es.iestiernogalvan.bibliotecadejuegos.misjuegos.BibliotecaJuegos
 
-class DetalleActivity {
+class DetalleActivity : AppCompatActivity() {
     private lateinit var binding: ActivityDetalleBinding
 
-    fun abrirDetalle(){
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        binding = ActivityDetalleBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+
         val id = intent.getIntExtra(EXTRA_ID, -1)
         val juego = BibliotecaJuegos.buscar(id)
         if (juego == null) {

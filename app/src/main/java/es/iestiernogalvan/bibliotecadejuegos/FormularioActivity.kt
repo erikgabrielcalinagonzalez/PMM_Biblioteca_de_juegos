@@ -48,7 +48,7 @@ class FormularioActivity : AppCompatActivity() {
 
         val genero = binding.spinnerGenero.selectedItem.toString()
         val formato = when (binding.grupoFormato.checkedRadioButtonId) {
-            R.id.radio_fisico -> getString(R.string.formato_op1)
+            R.id.radio_fisico -> getString(R.string.formato)
             R.id.radio_digital -> getString(R.string.formato_op2)
             R.id.radio_realidad_virtual -> getString(R.string.formato_op3)
             else -> getString(R.string.formato_op2)
