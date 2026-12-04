@@ -1,8 +1,11 @@
-<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="es">
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
     <string name="app_name">Biblioteca de Juegos</string>
 
     <string name="titulo_formulario">Nuevo juego</string>
-    <string name="hint_titulo_juego">Nombre juego</string>
+    <string name="hint_titulo_juego">Nombre del juego</string>
     <string name="dev_juego">Desarrolladora</string>
 
     <string-array name="generos">
@@ -13,20 +16,43 @@
         <item>Otros</item>
     </string-array>
 
-    <string-array name="formato">
-        <item>Físico</item>
-        <item>Digital</item>
-        <item>Realidad virtual</item>
-    </string-array>
+    <string name="titulo_generos">Género</string>
 
-    <string name="titulo_generos">Genero</string>
+    <string name="formato_juego">Formato</string>
+    <string name="formato_op1">Físico</string>
+    <string name="formato_op2">Digital</string>
+    <string name="formato_op3">Realidad virtual</string>
+
     <string name="form_chek_jugado">Jugado</string>
+
     <string name="boton_cancelar">Cancelar</string>
     <string name="boton_guardar">Guardar</string>
-    <string name="anadir_juego">Añadir juego</string>
     <string name="boton_borrar">Borrar</string>
-    <string name="error_obligatorio">Apartado obligatorio</string>
-    <string name="juego_guardado">El juego se guardó.</string>
+    <string name="boton_aceptar">Aceptar</string>
 
+    <string name="anadir_juego">Añadir juego</string>
+
+    <string name="error_obligatorio">Campo obligatorio</string>
+    <string name="juego_guardado">El juego se ha guardado</string>
+
+    <string name="lista_vacia">Todavía no tienes juegos. ¡Añade el primero!</string>
+
+    <string name="detalle_genero">Género: %1$s</string>
+    <string name="detalle_formato">Formato: %1$s</string>
+    <string name="detalle_jugado">Estado: Jugado</string>
+    <string name="detalle_no_jugado">Estado: No jugado</string>
+
+    <string name="confirmar_borrado_titulo">Confirmar borrado</string>
+    <string name="confirmar_borrado_mensaje">¿Seguro que quieres borrar este juego?</string>
+    <string name="confirmar_borrar_todos">¿Seguro que quieres borrar todos los juegos?</string>
+
+    <string name="juego_borrado">Juego borrado correctamente</string>
+    <string name="juegos_borrados">Todos los juegos han sido borrados</string>
+
+    <string name="menu_borrar_todos">Borrar todos</string>
+    <string name="menu_acerca_de">Acerca de</string>
+
+    <string name="acerca_de_titulo">Biblioteca de Juegos</string>
+    <string name="acerca_de_mensaje">Aplicación para guardar y organizar tu colección de videojuegos.</string>
 
 </resources>

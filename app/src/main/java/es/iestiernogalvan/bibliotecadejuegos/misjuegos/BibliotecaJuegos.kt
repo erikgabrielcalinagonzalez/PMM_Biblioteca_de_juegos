@@ -1,18 +1,33 @@
+
 package es.iestiernogalvan.bibliotecadejuegos.misjuegos
 
 object BibliotecaJuegos {
-    val juegos = mutableListOf(
-        Juego(1, "Cien años de soledad", "Gabriel García Márquez", "Novela", "Papel", true),
-        Juego(2, "Sapiens", "Yuval Noah Harari", "Ensayo", "Electrónico", false),
-        Juego(3, "Veinte poemas de amor y una canción desesperada", "Pablo Neruda", "Poesía", "Papel", true)
-    )
-    private var ultimoId = juegos.size
 
-    fun anadir(titulo: String, desarolladora: String, genero: String, formato: String, leido: Boolean) {
+    val juegos = mutableListOf(
+        Juego(1, "Minecraft", "Mojang", "Aventura", "Digital", true),
+        Juego(2, "The Legend of Zelda: Breath of the Wild", "Nintendo", "Aventura", "Físico", true),
+        Juego(3, "Resident Evil 4", "Capcom", "Terror", "Digital", false)
+    )
+
+    private var ultimoId = 3
+
+    fun anadir(
+        titulo: String,
+        desarrolladora: String,
+        genero: String,
+        formato: String,
+        jugado: Boolean
+    ) {
         ultimoId++
-        juegos.add(Juego(ultimoId, titulo, desarolladora, genero, formato, leido))
+
+        juegos.add(
+            Juego(ultimoId, titulo, desarrolladora, genero, formato, jugado)
+        )
     }
-    fun buscar(id: Int): Juego? = juegos.find { it.id == id }
+
+    fun buscar(id: Int): Juego? {
+        return juegos.find { it.id == id }
+    }
 
     fun borrar(id: Int) {
         juegos.removeAll { it.id == id }

@@ -1,11 +1,12 @@
+
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    xmlns:tools="http://schemas.android.com/tools"
     tools:context=".DetalleActivity">
-
 
     <ImageView
         android:id="@+id/imagen_portada"
@@ -17,7 +18,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
         app:srcCompat="@drawable/ic_launcher_game"
-        app:tint="?attr/colorPrimary"/>
+        app:tint="?attr/colorPrimary" />
 
     <TextView
         android:id="@+id/texto_titulo"
@@ -31,43 +32,49 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/imagen_portada"
-        tools:text="Prueba" />
+        tools:text="Minecraft" />
 
     <TextView
         android:id="@+id/texto_desarrolladora"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/texto_titulo"
-        tools:text="TextView" />
+        tools:text="Mojang" />
 
     <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="80dp"
-        android:layout_margin="10dp"
+        android:id="@+id/datos_juego"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:orientation="vertical"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/texto_desarrolladora"
-        android:orientation="vertical">
+        app:layout_constraintTop_toBottomOf="@id/texto_desarrolladora">
 
         <TextView
             android:id="@+id/texto_genero"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="TextView" />
+            android:padding="8dp"
+            tools:text="Género: Aventura" />
 
         <TextView
             android:id="@+id/texto_formato"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="TextView" />
+            android:padding="8dp"
+            tools:text="Formato: Digital" />
 
         <TextView
             android:id="@+id/texto_jugado"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="TextView" />
+            android:padding="8dp"
+            tools:text="Estado: Jugado" />
+
     </LinearLayout>
 
     <Button
@@ -75,6 +82,7 @@
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_margin="16dp"
+        android:minHeight="48dp"
         android:text="@string/boton_borrar"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"

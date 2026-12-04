@@ -1,5 +1,8 @@
-<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="en">
-    <string name="app_name">Games library</string>
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Games Library</string>
 
     <string name="titulo_formulario">New game</string>
     <string name="hint_titulo_juego">Game name</string>
@@ -13,22 +16,43 @@
         <item>Others</item>
     </string-array>
 
-    <string-array name="formato">
-        <item>Physical</item>
-        <item>Digital</item>
-        <item>Virtual reality</item>
-    </string-array>
-
-
     <string name="titulo_generos">Genre</string>
+
+    <string name="formato_juego">Format</string>
+    <string name="formato_op1">Physical</string>
+    <string name="formato_op2">Digital</string>
+    <string name="formato_op3">Virtual reality</string>
+
     <string name="form_chek_jugado">Played</string>
+
     <string name="boton_cancelar">Cancel</string>
-    <string name="boton_guardar">Register</string>
-    <string name="anadir_juego">Add game</string>
+    <string name="boton_guardar">Save</string>
     <string name="boton_borrar">Delete</string>
-    <string name="error_obligatorio">Obligatory space</string>
-    <string name="juego_guardado">The game is registered</string>>
+    <string name="boton_aceptar">Accept</string>
 
+    <string name="anadir_juego">Add game</string>
 
+    <string name="error_obligatorio">Required field</string>
+    <string name="juego_guardado">Game saved successfully</string>
+
+    <string name="lista_vacia">You don't have any games yet. Add your first one!</string>
+
+    <string name="detalle_genero">Genre: %1$s</string>
+    <string name="detalle_formato">Format: %1$s</string>
+    <string name="detalle_jugado">Status: Played</string>
+    <string name="detalle_no_jugado">Status: Not played</string>
+
+    <string name="confirmar_borrado_titulo">Confirm deletion</string>
+    <string name="confirmar_borrado_mensaje">Are you sure you want to delete this game?</string>
+    <string name="confirmar_borrar_todos">Are you sure you want to delete all games?</string>
+
+    <string name="juego_borrado">Game deleted successfully</string>
+    <string name="juegos_borrados">All games have been deleted</string>
+
+    <string name="menu_borrar_todos">Delete all</string>
+    <string name="menu_acerca_de">About</string>
+
+    <string name="acerca_de_titulo">Games Library</string>
+    <string name="acerca_de_mensaje">Application to save and organize your video game collection.</string>
 
 </resources>

@@ -1,5 +1,7 @@
+
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
@@ -20,7 +22,6 @@
             android:inputType="textCapSentences"
             android:minHeight="48dp" />
 
-
         <EditText
             android:id="@+id/edit_desarolladora"
             android:layout_width="match_parent"
@@ -31,7 +32,7 @@
 
         <TextView
             android:layout_width="match_parent"
-            android:layout_height="match_parent"
+            android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
             android:text="@string/titulo_generos" />
 
@@ -41,64 +42,77 @@
             android:layout_height="wrap_content"
             android:entries="@array/generos"
             android:minHeight="48dp" />
+
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:paddingTop="15dp"
             android:text="@string/formato_juego" />
+
         <RadioGroup
             android:id="@+id/grupo_formato"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:checkedButton="@id/radio_fisico">
+
             <RadioButton
                 android:id="@+id/radio_fisico"
-                android:layout_width="wrap_content"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:minHeight="48dp"
                 android:text="@string/formato_op1" />
+
             <RadioButton
                 android:id="@+id/radio_digital"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:minHeight="48dp"
                 android:text="@string/formato_op2" />
+
             <RadioButton
                 android:id="@+id/radio_realidad_virtual"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:minHeight="48dp"
                 android:text="@string/formato_op3" />
 
-            </RadioGroup>
+        </RadioGroup>
+
         <CheckBox
             android:id="@+id/check_jugado"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
+            android:minHeight="48dp"
             android:text="@string/form_chek_jugado" />
 
-            <LinearLayout
-                android:layout_width="match_parent"
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/boton_cancelar"
+                style="?attr/materialButtonOutlinedStyle"
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="24dp"
-                android:layout_marginHorizontal="16dp"
-                android:orientation="horizontal">
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:minHeight="48dp"
+                android:text="@string/boton_cancelar" />
 
-                <Button
-                    android:id="@+id/boton_cancelar"
-                    style="?attr/materialButtonOutlinedStyle"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_marginEnd="8dp"
-                    android:layout_weight="1"
-                    android:text="@string/boton_cancelar" />
-
-                <Button
-                    android:id="@+id/boton_guardar"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_marginStart="8dp"
-                    android:layout_weight="1"
-                    android:text="@string/boton_guardar" />
-            </LinearLayout>
+            <Button
+                android:id="@+id/boton_guardar"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:minHeight="48dp"
+                android:text="@string/boton_guardar" />
 
         </LinearLayout>
-    </ScrollView>
+
+    </LinearLayout>
+
+</ScrollView>
