@@ -1,4 +1,3 @@
-
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
@@ -35,7 +34,7 @@
     <string name="error_obligatorio">Required field</string>
     <string name="juego_guardado">Game saved successfully</string>
 
-    <string name="lista_vacia">You don't have any games yet. Add your first one!</string>
+    <string name="lista_vacia">You dont have any games yet. Add your first one!</string>
 
     <string name="detalle_genero">Genre: %1$s</string>
     <string name="detalle_formato">Format: %1$s</string>
